@@ -1,0 +1,12 @@
+langgraph
+langchain_core
+torch
+transformers
+langchain-ollama 
+langchain-chroma 
+langchain-community 
+redis 
+arxiv
+langgraph-checkpoint-redis
+langchain-tavily
+wikipedia

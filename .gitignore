@@ -1,0 +1,31 @@
+# --- Bảo mật & Môi trường (Đã có) ---
+.env
+.env.*
+
+# --- Python Virtual Environment (Đã có) ---
+venv/
+env/
+.venv/
+
+# --- Python Internal (BẮT BUỘC PHẢI THÊM) ---
+__pycache__/
+*.pyc
+
+# --- Database & Local Storage ---
+chroma_db/
+# Nếu bạn mount volume docker ra thư mục tên là 'redis' thì giữ dòng này
+redis/
+# Các file checkpoint của LangGraph (nếu có lưu file local thay vì redis)
+.langgraph_checkpoints/
+
+# --- File kết quả/Output (Tùy chọn) ---
+# Nên ignore để repo luôn sạch, trừ khi bạn muốn lưu mẫu báo cáo
+report.md
+*.log
+*.png
+
+# --- IDE & Hệ điều hành ---
+.DS_Store
+.vscode/
+.idea/
+
